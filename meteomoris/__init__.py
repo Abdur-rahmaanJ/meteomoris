@@ -1,6 +1,7 @@
 # print('meteomoris ~')
 
 from .meteo import Meteo
+from .astro import moon_illumination
 
 get_weekforecast = Meteo.get_weekforecast
 get_cityforecast = Meteo.get_cityforecast
@@ -29,5 +30,3 @@ get_today_equinox = Meteo.get_today_equinox
 get_today_tides = Meteo.get_today_tides
 
 __version__ = "2.13.0"
-
-
